@@ -1,0 +1,503 @@
+html{
+    scroll-behavior: smooth;
+    
+    
+}
+
+        
+body{
+            font-family:Arial, Helvetica, sans-serif;
+            margin: 0px;
+            background: linear-gradient(327deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 41%, rgba(250, 250, 250, 1) 83%);
+            
+        }
+
+        
+        .nav{
+            
+            z-index: 10;
+            height: 6.5vh;
+            width: 100vw;
+            
+            text-decoration: none;
+            align-items: center;
+            display: flex;
+            justify-content: space-evenly;
+            position: fixed;
+            background-color: white;
+            
+        }
+
+        
+        .nav1{
+            text-decoration: none;
+            z-index: 10;
+            margin: 10px;
+            padding: 5px;
+            box-sizing: border-box;
+            background-color: white;
+            
+            color: black;
+            transition: all;
+            transition-duration: 0.6s;
+            transition-timing-function: ease;
+            
+            
+            
+        }
+        .nav1:hover{
+            transform: scale(1.2);
+            border-radius: 50px;
+            background-color: #676767;
+            color: white;
+            z-index: 10;
+        
+        }
+        main{
+            background-image: url("./flat-lay-workstation-with-copy-space-laptop.jpg");
+            background-size: contain;
+            background-attachment: fixed;
+            height: 700px;
+            width: auto;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: space-evenly;
+            padding-top: 100px;
+            background-repeat: no-repeat;
+            background-position: 300px 50px;
+            transition: all;
+            transition-duration: 2s;
+            transition-timing-function: ease;
+
+        }
+
+        /* main:hover{
+            transform: scale(1.02);
+            background-size: contain;
+            background-attachment: fixed;
+        } */
+
+        .left{
+            /* background-color: rgb(255, 102, 0); */
+            height: 500px;
+            width: 700px;
+
+        }
+        .about{
+            
+            color: black;
+            margin-top: 100px;
+            margin-left: 10px;
+            height: 300px;
+            display: block;
+        }
+
+        .name{
+            font-size: 50px;
+            color: rgb(0, 0, 0);
+            
+
+        }
+        font{
+            color: aliceblue;
+        }
+        .intro{
+            height: 200px;
+            width: 800px;
+            margin-left: 300px;
+            color: aliceblue;
+            
+        }
+        
+        .btn{
+            text-decoration: none;
+            margin: 10px;
+            padding: 5px;
+            box-sizing: border-box;
+            background-color: white;
+            cursor: grab;
+            color: black;
+            border-radius: 25px;
+        }
+        .right{
+            background-color: rgba(255, 255, 0, 0);
+            height: 500px;
+            width: 700px;
+
+        }
+        .main2{
+            /* background-color: rgb(4, 55, 55); */
+            height: 500px;
+            width: auto;
+            display: flex;
+            justify-content: space-evenly;
+            
+        }
+        .cap{
+            
+            padding-top: 100px;
+            height: 20px;
+            width: auto;
+            text-align: center;
+            font-size: 30px;
+            
+            
+        }
+        .headphone{
+            text-align: end;
+            height: 300px;
+            width: 300px;;
+            margin: 50px;
+            color: black;
+            text-decoration: none;
+            background-image: url("brown_headphone-removebg-preview.png");
+            background-size: cover;
+            background-position: 0 -50px;
+            transition: all;
+            transition-duration: 2s;
+            transition-timing-function: ease;
+            filter: drop-shadow(-20px 20px 5px #676767);
+
+        }
+        .headphone:hover{
+            background-image: url("brown_headphone-removebg-preview.png");
+            background-size: cover;
+            transform: scale(1.2);
+            filter: drop-shadow(-20px 20px 20px #676767);
+
+        }
+        .perfume{
+            text-align: end;
+            height: 300px;
+            width: 300px;;
+            margin: 50px;
+            color: black;
+            text-decoration: none;
+            background-image: url("perfumepng.png");
+            background-size: cover;
+            transition: all;
+            transition-duration: 2s;
+            transition-timing-function: ease;
+            filter: drop-shadow(-20px 20px 5px #676767);
+        }
+        .perfume:hover{
+            background-image: url("perfumepng.png");
+            background-size: cover;
+            transform: scale(1.2);
+            filter: drop-shadow(-20px 20px 20px #676767);
+        }
+
+        .compatto{
+            text-align: end;
+            height: 300px;
+            width: 300px;;
+            margin: 50px;
+            color: black;
+            text-decoration: none;
+            background-image: url("./compatto-logo-footer.svg");
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: 0 80px;
+            transition: all;
+            transition-duration: 2s;
+            transition-timing-function: ease;
+            filter: drop-shadow(-20px 20px 5px #676767);
+        }
+        .compatto:hover{
+            background-image: url("./compatto-logo-footer.svg");
+            background-size: contain;
+            transform: scale(1.2);
+            filter: drop-shadow(-20px 20px 20px #676767);
+        }
+
+        .hotel{
+            text-align: end;
+            height: 300px;
+            width: 300px;;
+            margin: 50px;
+            color: black;
+            text-decoration: none;
+            background-image: url("./beautiful-shot-mountains-cloudy-sky-from-inside-plane-windows-removebg-preview\ \(1\).png");
+            background-size: cover;
+            background-position: 0 0px;
+            transition: all;
+            transition-duration: 2s;
+            transition-timing-function: ease;
+            filter: drop-shadow(-20px 20px 5px #676767);
+        }
+        .hotel:hover{
+            background-image: url("./beautiful-shot-mountains-cloudy-sky-from-inside-plane-windows-removebg-preview\ \(1\).png");
+            background-size: cover;
+            transform: scale(1.2);
+            filter: drop-shadow(-20px 20px 20px #676767);
+        }
+        .main3{
+            background-color: #676767;
+            background-image: url("./open-laptop-with-glowing-screen-notepad-table-night.jpg");
+            height: 400px;
+            width: auto;
+            margin-top: 50px;
+            display: flex;
+            justify-content: space-evenly;
+            text-align: center;
+            background-size: cover;
+            background-attachment: fixed;
+            
+        }
+        .expr1{
+            
+            height:300px ;
+            width: 900px;
+            overflow: auto;
+            margin: 10px;
+            padding: 20px;
+            transition: all;
+            color: white;
+            transition-duration: 2s;
+            transition-timing-function: ease;
+            border-radius: 25px;
+            background-repeat: no-repeat;
+            
+            background-position: 50px 30px;
+            border: 2px solid black;
+            
+            background-image: url("./vois-removebg-preview.png");
+        }
+        ul{
+            list-style: none;
+        }
+        .expr1:hover{
+            
+            transform: scale(1.01);
+            width: 2000px;
+            background-color: #000000eb;
+            
+            
+           
+
+            
+        }
+        .expr2{
+            
+            background-image: url("./teleperformance-logo-removebg-preview.png");
+            background-repeat: no-repeat;
+            height:300px ;
+            width: 900px;
+            margin: 10px;
+            padding: 20px;
+            color: white;
+            transition-duration: 2s;
+            transition-timing-function: ease;
+            border: 2px solid black;
+            border-radius: 25px;
+            background-position: 100px 10px;
+        }
+        .expr2:hover{
+            transform: scale(1.01);
+            width: 2000px;
+            background-color: #000000eb;
+            
+        }
+        
+        .main4{
+           
+            background-attachment: fixed;
+            background-size: cover;
+            height: 80vh;
+            width: auto;
+            margin-top: 10px;
+            box-sizing: border-box;
+            background-repeat: no-repeat;  
+        }
+        .mern{
+            height: 40vh;
+            width: 40vw;
+            margin: 50px 0px 50px 100px;
+            filter: drop-shadow(-20px 20px 50px #676767);
+        }
+        
+        
+        .footer{
+            /* background-image: url("./laptop-computer-mouse-glasses-white-table-night-top-view.jpg"); */
+            height: 60vh;
+            width: auto;
+            margin: 100px;
+            border-radius: 25px;
+            display: flex;
+            justify-content: center;
+            background-size: cover;
+            background-attachment: fixed;
+            align-items: center;
+            padding: 10px;
+            background-color: #17171751;
+        }
+
+        .l{
+            height: 80px!important;
+            width: 80px!important;
+            
+        }
+        .l:hover{
+
+            /* transform: scale(1.2); */
+            border-radius: 50px;
+        }
+
+        .phone{
+            height: 100px;
+            width: 100px;
+            overflow: hidden;
+            
+            background-size: cover;
+            background-position: -25px 0px;
+            background-repeat: no-repeat;
+            background-image: url("./whatsapp\ \(1\).png");
+            transition: all;
+            transition-duration: 1s;
+            transition-timing-function: ease;
+        }
+
+        
+        /* .instagram{
+            height: 100px;
+            width: 100px;
+            overflow: hidden;
+            background-size: contain;
+            background-repeat: no-repeat;
+            transition: all;
+            transition-duration: 1s;
+            transition-timing-function: ease;
+            background-image: url("./instalogo.jpeg");
+        }
+        .instagram:hover{
+
+            transform: scale(1.2);
+            border-radius: 50px;
+        } */
+
+        .email{
+            height: 100px;
+            width: 100px;
+            overflow: hidden;
+            background-size: contain;
+            background-repeat: no-repeat;
+            transition: all;
+            transition-duration: 1s;
+            transition-timing-function: ease;
+            background-image: url("./gmaillogo.png");
+        }
+        
+
+        /* .linkedin{
+            height: 100px;
+            width: 100px;
+            overflow: hidden;
+            background-size: contain;
+            background-repeat: no-repeat;
+            border-bottom-right-radius: 30px;
+            transition: all;
+            transition-duration: 1s;
+            transition-timing-function: ease;
+            background-image: url("./linkedinlogo.jpeg");
+        }
+        .linkedin:hover{
+
+            transform: scale(1.2);
+            border-radius: 50px;
+        } */
+
+
+        
+    
+
+
+/* From Uiverse.io by DavidTM96 */ 
+.form {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  font-family: inherit;
+  gap: 10px;
+  padding-inline: 2em;
+  padding-bottom: 0.4em;
+  background-color: #17171764;
+  
+  border-radius: 20px;
+}
+
+.form-heading {
+  text-align: center;
+  margin: 2em;
+  color: white;
+  font-size: 1.2em;
+  background-color: transparent;
+  align-self: center;
+}
+
+.form-field {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  border-radius: 10px;
+  padding: 0.6em;
+  border: none;
+  outline: none;
+  color: white;
+  background-color: #171717;
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.input-field {
+  background: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: #ccd6f6;
+  padding-inline: 1em;
+}
+
+.sendMessage-btn {
+  cursor: pointer;
+  margin-bottom: 3em;
+  padding: 1em;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: white;
+  font-weight: bold;
+  outline: 1px solid white;
+  transition: all ease-in-out 0.3s;
+}
+
+.sendMessage-btn:hover {
+  transition: all ease-in-out 0.3s;
+  background-color: white;
+  color: #000;
+  cursor: pointer;
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.form-card1 {
+  /* background-image: linear-gradient(163deg, #64ffda 0%, #64ffda 100%); */
+  border-radius: 22px;
+  transition: all 0.3s;
+}
+
+.form-card1:hover {
+  box-shadow: 0px 0px 30px 1px rgba(100, 255, 218, 0.3);
+}
+
+.form-card2 {
+  border-radius: 0;
+  transition: all 0.2s;
+}
+
+.form-card2:hover {
+  transform: scale(0.98);
+  border-radius: 20px;
+}
+
+        
+
