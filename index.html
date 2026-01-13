@@ -82,9 +82,10 @@
 <script>
   let body=document.querySelector("body");
       toggle=document.querySelectorAll(".toggle")
+      button=document.getElementsByName("button")
 
       console.log(toggle)
-
+     
     let isOk =  true ;
  
              function lightmode() {
@@ -93,6 +94,8 @@
                     body.setAttribute("Id","bodylight")
                     toggle.forEach(node => {
         node.setAttribute("id", "light");
+        
+
       });
         
                     isOk = false;
